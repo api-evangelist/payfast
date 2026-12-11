@@ -197,6 +197,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://payfast.io)
 - [Documentation](https://developers.payfast.co.za/documentation)
+- [Getting started](https://developers.payfast.co.za/docs#step_1_form_fields)
 - [Pricing](https://payfast.io/fees)
 - [Support](https://support.payfast.help)
 - [Blog](https://payfast.io/resources)
