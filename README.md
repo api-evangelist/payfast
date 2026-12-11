@@ -74,11 +74,11 @@ Everything profiled for PayFast is published on APIs.io rather than in this repo
 
 ### APIs (13)
 
-- [PayFast Subscriptions API](https://apis.io/apis/payfast/payfast-subscriptions-api/) — REST API for managing recurring billing subscriptions, including fetching subscription details, pausing, unpausing, cancelling, updating subscription…
-- [PayFast Tokenization API](https://apis.io/apis/payfast/payfast-tokenization-api/) — REST API for managing tokenized recurring card payment agreements, allowing merchants to charge customers at future dates and amounts without storing card…
-- [PayFast Transaction History API](https://apis.io/apis/payfast/payfast-transaction-history-api/) — REST API for querying merchant transaction history with support for date range queries, daily summaries, weekly aggregations, and monthly aggregations,…
-- [PayFast Credit Card Transactions API](https://apis.io/apis/payfast/payfast-credit-card-transactions-api/) — REST API for querying individual credit card transaction details by transaction ID, giving merchants programmatic access to card payment records.
-- [PayFast Refunds API](https://apis.io/apis/payfast/payfast-refunds-api/) — REST API for merchants to initiate and track refunds on completed transactions, specifying refund amount, reason, and account type for disbursement back to…
+- [PayFast Subscriptions API](https://apis.io/apis/payfast/payfast-subscriptions-api-2/) — REST API for managing recurring billing subscriptions, including fetching subscription details, pausing, unpausing, cancelling, updating subscription…
+- [PayFast Tokenization API](https://apis.io/apis/payfast/payfast-tokenization-api-2/) — REST API for managing tokenized recurring card payment agreements, allowing merchants to charge customers at future dates and amounts without storing card…
+- [PayFast Transaction History API](https://apis.io/apis/payfast/payfast-transaction-history-api-2/) — REST API for querying merchant transaction history with support for date range queries, daily summaries, weekly aggregations, and monthly aggregations,…
+- [PayFast Credit Card Transactions API](https://apis.io/apis/payfast/payfast-credit-card-transactions-api-2/) — REST API for querying individual credit card transaction details by transaction ID, giving merchants programmatic access to card payment records.
+- [PayFast Refunds API](https://apis.io/apis/payfast/payfast-refunds-api-2/) — REST API for merchants to initiate and track refunds on completed transactions, specifying refund amount, reason, and account type for disbursement back to…
 - [PayFast Credit Card Transactions API](https://apis.io/apis/payfast/payfast-credit-card-transactions-api/) — Query individual credit card transaction details
 - [PayFast Notifications API](https://apis.io/apis/payfast/payfast-notifications-api/) — Validate ITN (Instant Transaction Notification) webhooks
 - [PayFast Onsite Checkout API](https://apis.io/apis/payfast/payfast-onsite-checkout-api/) — Generate payment identifiers for embedded (onsite) checkout flows
@@ -96,21 +96,31 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Payfast Agentic Access](https://apis.io/agentic-access/payfast/payfast-agentic-access/)
+- [PayFast Agentic Access](https://apis.io/agentic-access/payfast/payfast-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
+- [AdhocChargeRequest](https://apis.io/schemas/payfast/payfast-adhoc-charge-request/)
+- [AdhocChargeResponse](https://apis.io/schemas/payfast/payfast-adhoc-charge-response/)
+- [CreditCardTransactionResponse](https://apis.io/schemas/payfast/payfast-credit-card-transaction-response/)
+- [OnsitePaymentRequest](https://apis.io/schemas/payfast/payfast-onsite-payment-request/)
 - [PayFast Payment Form Request](https://apis.io/schemas/payfast/payfast-payment-form/)
+- [PaymentFormRequest](https://apis.io/schemas/payfast/payfast-payment-form-request/)
 - [PayFast Refund Request](https://apis.io/schemas/payfast/payfast-refund-request/)
+- [RefundResponse](https://apis.io/schemas/payfast/payfast-refund-response/)
+- [SubscriptionActionResponse](https://apis.io/schemas/payfast/payfast-subscription-action-response/)
+- [SubscriptionResponse](https://apis.io/schemas/payfast/payfast-subscription-response/)
 - [PayFast Subscription Update Request](https://apis.io/schemas/payfast/payfast-subscription-update/)
+- [TransactionHistoryResponse](https://apis.io/schemas/payfast/payfast-transaction-history-response/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Payfast Context](https://apis.io/jsonld/payfast/payfast/)
+- [Payfast Context](https://apis.io/jsonld/payfast/payfast-context/)
 
 #### Examples (6)
 
@@ -136,36 +146,50 @@ Postman and Open Collection request collections.
 - [PayFast Credit Card Transactions Tokenization API](https://apis.io/collections/payfast/open-payfast-tokenization-api/)
 - [PayFast Credit Card Transactions Transaction History API](https://apis.io/collections/payfast/open-payfast-transaction-history-api/)
 
-#### Governance rules (1)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [PayFast Credit Card Transactions Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-credit-card-transactions-api-phrasing-overlay/)
+- [PayFast Notifications Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-notifications-api-phrasing-overlay/)
+- [PayFast Onsite Checkout Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-onsite-checkout-api-phrasing-overlay/)
+- [PayFast Payment Form Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-payment-form-api-phrasing-overlay/)
+- [PayFast Refunds Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-refunds-api-phrasing-overlay/)
+- [PayFast Subscriptions Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-subscriptions-api-phrasing-overlay/)
+- [PayFast Tokenization Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-tokenization-api-phrasing-overlay/)
+- [PayFast Transaction History Api Phrasing Overlay](https://apis.io/overlays/payfast/payfast-transaction-history-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [PayFast — jsonschema rules](https://apis.io/rules/payfast/payfast-jsonschema-spectral-rules/)
+- [PayFast API Rules](https://apis.io/rules/payfast/payfast-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Payfast Authentication](https://apis.io/security/payfast/payfast-authentication/)
-- [Payfast Domain Security](https://apis.io/security/payfast/payfast-domain-security/)
+- [PayFast Authentication](https://apis.io/security/payfast/payfast-authentication/)
+- [PayFast Domain Security](https://apis.io/security/payfast/payfast-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Payfast Plans Pricing](https://apis.io/plans/payfast/payfast-plans-pricing/)
+- [PayFast Plans Pricing](https://apis.io/plans/payfast/payfast-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Payfast Rate Limits](https://apis.io/rate-limits/payfast/payfast-rate-limits/)
+- [PayFast Rate Limits](https://apis.io/rate-limits/payfast/payfast-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Payfast Finops](https://apis.io/finops/payfast/payfast-finops/)
+- [PayFast Finops](https://apis.io/finops/payfast/payfast-finops/)
 
 ## Where to find this API
 
@@ -176,22 +200,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://payfast.io/fees)
 - [Support](https://support.payfast.help)
 - [Blog](https://payfast.io/resources)
+- [Privacy policy](https://payfast.io/privacy-policy/)
 - [Status](https://status.payfast.io)
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 55.1 |
+| Discoverability | 73.2 |
+| Contract quality | 63.2 |
 | Contract governance | 9.8 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 22.1** — agent-aware
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,8 +226,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -214,8 +239,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/payfast/](https://apis.io/providers/payfast/).
 
